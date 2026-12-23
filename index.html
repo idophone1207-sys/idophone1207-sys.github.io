@@ -16,8 +16,10 @@ input,textarea{font:inherit}
 @media (max-width: 760px){.steps-line{display:none}}
 </style>
 <style>html{scroll-behavior:smooth} @media (max-width:600px){h1{font-size:36px!important} h2{font-size:32px!important} section>div{padding-top:80px!important;padding-bottom:80px!important}}</style>
+<style>.skip{position:absolute;right:-9999px;top:0}.skip:focus{right:12px;top:12px;background:#1F3A2E;color:#fff;padding:10px 16px;z-index:10000}#lead-form input:focus-visible,#lead-form textarea:focus-visible{outline:3px solid #C9A45C;outline-offset:3px}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
 </head>
 <body>
+<a href="#top" class="skip">דילוג לתוכן</a>
 <div dir="rtl" style="background: #F7F1E8; color: #1F3A2E; font-family: Heebo, Arial, sans-serif; font-weight: 300; line-height: 1.7">
 
 <header>
@@ -191,15 +193,16 @@ input,textarea{font:inherit}
 <p style="margin: 0; font-size: 18px; color: #E4DFD0">נבין איפה העסק עומד ומה הצעד הראשון. אם מתאים, נקבע אבחון.</p>
 </div>
 <form id="lead-form" style="width: 100%; max-width: 520px; display: flex; flex-direction: column; gap: 20px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #E4DFD0">שם<input name="name" type="text" required autocomplete="name" style="padding: 12px 0; border: 0; border-bottom: 1px solid #6F8577; background: transparent; color: #F7F1E8; text-align: center"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #E4DFD0">טלפון<input name="phone" type="tel" required autocomplete="tel" style="padding: 12px 0; border: 0; border-bottom: 1px solid #6F8577; background: transparent; color: #F7F1E8; text-align: center"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #E4DFD0">שם (חובה)<input name="name" type="text" required autocomplete="name" style="padding: 12px 0; border: 0; border-bottom: 1px solid #6F8577; background: transparent; color: #F7F1E8; text-align: center"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #E4DFD0">טלפון (חובה)<input name="phone" type="tel" required autocomplete="tel" style="padding: 12px 0; border: 0; border-bottom: 1px solid #6F8577; background: transparent; color: #F7F1E8; text-align: center"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #E4DFD0">ספר לי על העסק במשפט<textarea name="about" rows="2" style="padding: 12px 0; border: 0; border-bottom: 1px solid #6F8577; background: transparent; color: #F7F1E8; resize: vertical; text-align: center"></textarea></label>
+<label style="display: flex; align-items: flex-start; justify-content: center; gap: 10px; font-size: 14px; color: #E4DFD0; line-height: 1.6; text-align: right"><input type="checkbox" name="consent" value="כן" required style="margin-top: 5px; width: 18px; height: 18px; flex: none; accent-color: #C9A45C">אני מאשר/ת שעידו כהן ייצור איתי קשר לגבי הפנייה, בהתאם ל<a href="privacy.html" style="color: #E4DFD0">מדיניות הפרטיות</a>.</label>
 <input type="hidden" name="source" value="אתר">
 <button type="submit" style="align-self: center; border: 0; background: #F7F1E8; color: #1F3A2E; font: inherit; font-weight: 500; font-size: 16px; padding: 15px 32px; border-radius: 999px; cursor: pointer; margin-top: 8px">שלחו לי פרטים</button>
 </form>
-<p id="lead-thanks" hidden style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 26px">תודה! אחזור אליך תוך יום עסקים.</p>
+<p id="lead-thanks" role="status" hidden style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 26px">תודה! אחזור אליך תוך יום עסקים.</p>
 </div>
-<div style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; border-top: 1px solid #35503F; text-align: center; font-size: 13px; color: #C9C2AE">© עידו כהן · כלכלן אקטיבי לעסק · אין באמור ייעוץ השקעות או ייעוץ מס</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; border-top: 1px solid #35503F; text-align: center; font-size: 13px; color: #C9C2AE">© עידו כהן · כלכלן אקטיבי לעסק · אין באמור ייעוץ השקעות או ייעוץ מס<br><a href="privacy.html" style="color: #C9C2AE">מדיניות פרטיות</a> · <a href="terms.html" style="color: #C9C2AE">תנאי שימוש</a> · <a href="accessibility.html" style="color: #C9C2AE">הצהרת נגישות</a></div>
 </section>
 
 </div>
@@ -220,5 +223,6 @@ form.addEventListener('submit', async (ev) => {
   }
 });
 </script>
+<script src="a11y.js"></script>
 </body>
 </html>
