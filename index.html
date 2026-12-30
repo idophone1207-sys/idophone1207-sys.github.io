@@ -7,7 +7,7 @@
 <meta name="description" content="טבלה בחינם לבעלי עסקים. ממלאים כמה נכנס וכמה יצא, ורואים כמה נשאר בסוף החודש וכמה יצא לשעת עבודה.">
 <link rel="canonical" href="https://idocohen.site/">
 <meta property="og:title" content="כמה כסף באמת נשאר לך בסוף החודש?">
-<meta property="og:description" content="טבלה בחינם לבעלי עסקים. משאירים שם וטלפון ומורידים.">
+<meta property="og:description" content="טבלה בחינם לבעלי עסקים. משאירים פרטים ומקבלים אותה למייל.">
 <meta property="og:url" content="https://idocohen.site/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@300;400;500;700&display=swap">
 <style>
@@ -66,7 +66,7 @@ a:focus-visible,input:focus-visible,summary:focus-visible,button:focus-visible{o
 <h1>כמה כסף <span class="hl">באמת נשאר</span> לך בסוף החודש?</h1>
 <p>טבלה בחינם לבעלי עסקים. ממלאים כמה נכנס וכמה יצא, ורואים כמה נשאר וכמה יצא לך לשעת עבודה.</p>
 <a class="btn" href="#contact" data-open>לקבלת הטבלה לחצו כאן</a>
-<p class="small">משאירים שם וטלפון, ומורידים מיד למחשב.</p>
+<p class="small">משאירים פרטים, והטבלה מגיעה למייל.</p>
 </div>
 <div>
 <div class="sheet"><table>
@@ -114,20 +114,22 @@ a:focus-visible,input:focus-visible,summary:focus-visible,button:focus-visible{o
 <div class="box">
 <div id="ask">
 <h2 id="ask-title" tabindex="-1">לקבלת הטבלה</h2>
-<p>משאירים שם וטלפון, ומיד אחר כך אפשר להוריד.</p>
+<p>משאירים פרטים, והטבלה נשלחת אליך למייל.</p>
 <form id="lead-form" novalidate>
 <div class="f"><label for="name">שם</label><input id="name" name="name" type="text" required autocomplete="name" aria-describedby="name-err"><span class="err" id="name-err" hidden>צריך למלא שם.</span></div>
 <div class="f"><label for="phone">טלפון</label><input id="phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" aria-describedby="phone-err"><span class="err" id="phone-err" hidden>צריך מספר טלפון מלא, למשל 050-1234567.</span></div>
+<div class="f"><label for="email">מייל</label><input id="email" name="email" type="email" inputmode="email" dir="ltr" required autocomplete="email" aria-describedby="email-err"><span class="err" id="email-err" hidden>צריך כתובת מייל מלאה, למשל name@gmail.com.</span></div>
 <div><label class="ok"><input id="consent" type="checkbox" name="consent" value="כן" required aria-describedby="consent-err"><span>אני מאשר/ת שעידו כהן ייצור איתי קשר לגבי הפנייה, בהתאם ל<a href="privacy.html" target="_blank" rel="noopener">מדיניות הפרטיות</a>.</span></label><span class="err" id="consent-err" hidden>צריך לסמן את האישור כדי להמשיך.</span></div>
+<div><label class="ok"><input id="newsletter" type="checkbox" name="newsletter" value="כן"><span>לא חובה: אני רוצה לקבל במייל גם ניוזלטר מעידו כהן, עם חדשות AI לעסק ותוכן שחוסך זמן. הוא יכול לכלול גם הצעות לשירותים. אפשר להסיר בכל רגע.</span></label></div>
 <input type="hidden" name="source" value="דף נחיתה – טבלה">
-<button class="btn" type="submit">שליחה והורדת הטבלה</button>
+<button class="btn" type="submit">לקבלת הטבלה במייל</button>
 <p class="err" id="send-err" role="alert" hidden>השליחה לא הצליחה. כדאי לבדוק את החיבור לאינטרנט וללחוץ שוב.</p>
 </form>
 </div>
 <div id="lead-thanks" class="done" hidden>
-<h2 id="done-title" tabindex="-1">תודה! הטבלה שלך מוכנה.</h2>
-<a id="dl" class="btn" href="free-table.xlsx" download="כמה כסף נשאר לעסק.xlsx">להורדת הטבלה</a>
-<p class="hint">נכנסת מהטלפון? הכי נוח למלא במחשב. <a href="https://wa.me/?text=%D7%94%D7%98%D7%91%D7%9C%D7%94%20%D7%9C%D7%A2%D7%A1%D7%A7%3A%20https%3A%2F%2Fidocohen.site%2Ffree-table.xlsx" target="_blank" rel="noopener">אפשר לשלוח לעצמך את הקישור בוואטסאפ</a> ולפתוח אותו שם.</p>
+<h2 id="done-title" tabindex="-1">תודה! הטבלה בדרך למייל שלך.</h2>
+<p>היא אמורה להגיע תוך כמה דקות. הכי נוח לפתוח אותה במחשב.</p>
+<p class="hint">לא הגיעה? כדאי לבדוק בספאם וב"קידומי מכירות".</p>
 </div>
 </div>
 <footer>© עידו כהן · כלכלן פרטי לעסק · אין באמור ייעוץ השקעות או ייעוץ מס<br><a href="services.html">השירותים שלי</a> · <a href="privacy.html">מדיניות פרטיות</a> · <a href="terms.html">תנאי שימוש</a> · <a href="accessibility.html">הצהרת נגישות</a></footer>
@@ -147,6 +149,7 @@ document.querySelectorAll('[data-open]').forEach((a) => a.addEventListener('clic
 const valid = {
   name: () => $('name').value.trim().length > 1,
   phone: () => /^(0\d{8,9}|972\d{8,9})$/.test($('phone').value.replace(/\D/g, '')),
+  email: () => /^[^\s@,;<>"']+@[^\s@,;<>"']+\.[a-z]{2,}$/i.test($('email').value.trim()),
   consent: () => $('consent').checked,
 };
 const check = (id) => {
@@ -174,7 +177,6 @@ form.addEventListener('submit', async (ev) => {
   $('lead-thanks').hidden = false;
   $('done-title').focus({ preventScroll: true });
   $('contact').scrollIntoView();
-  if (computer) $('dl').click(); // במחשב ההורדה מתחילה לבד
 });
 </script>
 <script src="a11y.js"></script>
