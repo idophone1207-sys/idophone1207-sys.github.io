@@ -3,224 +3,177 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>עידו כהן – כלכלן פרטי לעסק</title>
-<meta name="description" content="ליווי כלכלי ודיגיטלי לעסקים קטנים: אתר, ניהול לקוחות, שיווק וכלכלה, במקום אחד.">
-<meta property="og:title" content="עידו כהן – כלכלן פרטי לעסק">
-<meta property="og:description" content="אני לא שולח אותך לאנשים. אני בונה איתך את העסק.">
-<meta property="og:image" content="ido.jpg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&family=Heebo:wght@300;400;500;700&display=swap">
+<title>כמה כסף באמת נשאר לך בסוף החודש? | עידו כהן</title>
+<meta name="description" content="טבלה בחינם לבעלי עסקים. ממלאים כמה נכנס וכמה יצא, ורואים כמה נשאר בסוף החודש וכמה יצא לשעת עבודה.">
+<link rel="canonical" href="https://idocohen.site/">
+<meta property="og:title" content="כמה כסף באמת נשאר לך בסוף החודש?">
+<meta property="og:description" content="טבלה בחינם לבעלי עסקים. משאירים שם וטלפון ומורידים.">
+<meta property="og:url" content="https://idocohen.site/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@300;400;500;700&display=swap">
 <style>
-body{margin:0}
-a{color:#7A5C2B}a:hover{color:#1F3A2E}
-input,textarea{font:inherit}
-@media (max-width: 760px){.steps-line{display:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#F7F1E8;color:#1F3A2E;font:300 18px/1.7 Heebo,Arial,sans-serif}
+h1,h2,h3{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5vw,62px)}h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:24px}p{margin:0}
+.w{max-width:1080px;margin:0 auto;padding-inline:24px}
+.top{border-bottom:1px solid #DDD6C6}.top .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.logo{color:#1F3A2E;text-decoration:none;line-height:1.25}.logo b{display:block;font:400 25px 'Frank Ruhl Libre',serif}.logo span{font-size:14px;color:#4F5E55}
+.top .to{color:#1F3A2E;font-weight:400;font-size:16px;padding:10px 0}
+.btn{display:inline-block;border:0;background:#1F3A2E;color:#fff;text-align:center;text-decoration:none;font:500 19px/1.4 Heebo,Arial,sans-serif;padding:16px 32px;border-radius:999px;cursor:pointer}
+.btn:hover{background:#2A4A3B;color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding-block:64px 88px}
+.hero .t{display:flex;flex-direction:column;align-items:flex-start;gap:24px}.hero .t>p{font-size:21px;color:#3C4841;max-width:27em}
+.small{font-size:16px;color:#4F5E55}
+.sheet{background:#fff;border:1px solid #1F3A2E;border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(31,58,46,.14)}
+.sheet table{width:100%;border-collapse:collapse}.sheet caption{background:#1F3A2E;color:#F7F1E8;font-weight:500;font-size:19px;padding:14px 20px;text-align:right}
+.sheet th,.sheet td{padding:10px 20px;border-top:1px solid #E7E1D3;font-weight:400;text-align:right}
+.sheet td{text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}.sheet .out td{color:#9B3B2E}
+.sheet .sum th,.sheet .sum td{background:#E9EEE6;font-weight:700;font-size:21px}
+.cap{margin-top:12px;font-size:15px;color:#4F5E55}
+.sec{padding-block:80px}.alt{background:#EEE9DC}.sec h2{margin-bottom:28px}
+.lead{max-width:38em;display:grid;gap:18px;font-size:20px;color:#3C4841}
+.rows{margin:0;padding:0;list-style:none}.rows li{display:grid;grid-template-columns:48px 11em 1fr;gap:20px;padding:22px 0;border-top:1px solid #C9C2AE;align-items:baseline;counter-increment:s}
+.rows{counter-reset:s}.rows li::before{content:counter(s);font:500 32px 'Frank Ruhl Libre',serif;color:#7A5C2B}.rows p{color:#3C4841}
+.go{margin-top:36px}
+details{border-top:1px solid #C9C2AE;padding:18px 0}summary{font-weight:500;font-size:20px;cursor:pointer}details p{padding-top:10px;color:#3C4841;max-width:40em}
+#contact{background:#1F3A2E;color:#F7F1E8;padding-block:80px 24px}
+#contact .box{max-width:520px;margin:0 auto;padding-inline:24px}
+#contact h2:focus{outline:none}
+#contact .box>div>p{font-size:19px;color:#E4DFD0;margin-top:14px}
+form{display:grid;gap:20px;margin-top:32px}
+.f{display:grid;gap:6px;font-weight:400;font-size:17px}.f input{width:100%;font:400 19px Heebo,Arial,sans-serif;color:#1F3A2E;background:#fff;border:2px solid #fff;border-radius:10px;padding:13px 16px;text-align:right}
+.f input[aria-invalid=true]{border-color:#E9A79B}.err{color:#FFC9BF;font-weight:500;font-size:16px}
+.ok{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:16px;line-height:1.6;color:#E4DFD0}.ok input{width:22px;height:22px;margin:3px 0 0;accent-color:#C9A45C}
+#contact a:not(.btn){color:#F7F1E8}
+#contact .btn{background:#F7F1E8;color:#1F3A2E;width:100%}#contact .btn:hover{background:#fff}#contact .btn[disabled]{opacity:.75;cursor:default}
+.done{display:grid;gap:20px}.done .hint{border-top:1px solid #45604F;padding-top:20px}
+footer{margin-top:72px;padding:24px;border-top:1px solid #35503F;text-align:center;font-size:15px;color:#D6D0BF}
+a:focus-visible,input:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #C9A45C;outline-offset:3px}
+.skip{position:absolute;right:-9999px}.skip:focus{right:12px;top:12px;background:#1F3A2E;color:#fff;padding:10px 16px;z-index:9}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:44px;padding-block:36px 56px}.hero .btn,.go{width:100%}.sec{padding-block:56px}.rows li{grid-template-columns:36px 1fr;gap:6px 12px}.rows li p{grid-column:2}.sheet th,.sheet td{padding-inline:16px}#contact{padding-block:56px 80px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<style>html{scroll-behavior:smooth} @media (max-width:600px){h1{font-size:36px!important} h2{font-size:32px!important} section>div{padding-top:80px!important;padding-bottom:80px!important}}</style>
-<style>.skip{position:absolute;right:-9999px;top:0}.skip:focus{right:12px;top:12px;background:#1F3A2E;color:#fff;padding:10px 16px;z-index:10000}#lead-form input:focus-visible,#lead-form textarea:focus-visible{outline:3px solid #C9A45C;outline-offset:3px}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
 </head>
 <body>
-<a href="#top" class="skip">דילוג לתוכן</a>
-<div dir="rtl" style="background: #F7F1E8; color: #1F3A2E; font-family: Heebo, Arial, sans-serif; font-weight: 300; line-height: 1.7">
+<a href="#main" class="skip">דילוג לתוכן</a>
+<header class="top"><div class="w"><a class="logo" href="index.html"><b>עידו כהן</b><span>כלכלן פרטי לעסק</span></a><a class="to" href="services.html">השירותים שלי</a></div></header>
+<main id="main">
 
-<header>
-<div style="max-width: 1120px; margin: 0 auto; padding: 32px 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 20px; border-bottom: 1px solid #DDD6C6">
-<a href="#top" style="display: flex; flex-direction: column; align-items: center; text-decoration: none; color: #1F3A2E; line-height: 1.2">
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: 28px; letter-spacing: 0.04em">עידו כהן</span>
-<span style="font-size: 11px; letter-spacing: 0.24em; color: #4F5E55">כלכלן פרטי לעסק</span>
-</a>
-<nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 32px; font-size: 15px; font-weight: 400">
-<a href="#services" style="text-decoration: none; color: #1F3A2E">שירותים</a>
-<a href="#packages" style="text-decoration: none; color: #1F3A2E">חבילות</a>
-<a href="#process" style="text-decoration: none; color: #1F3A2E">איך מתחילים</a>
-<a href="#contact" style="text-decoration: none; color: #1F3A2E; border: 1px solid #1F3A2E; padding: 10px 20px; border-radius: 999px">לשיחת היכרות</a>
-</nav>
+<section class="w hero">
+<div class="t">
+<h1>כמה כסף באמת נשאר לך בסוף החודש?</h1>
+<p>טבלה בחינם לבעלי עסקים. ממלאים כמה נכנס וכמה יצא, ורואים כמה נשאר וכמה יצא לך לשעת עבודה.</p>
+<a class="btn" href="#contact" data-open>לקבלת הטבלה לחצו כאן</a>
+<p class="small">משאירים שם וטלפון, ומורידים מיד למחשב.</p>
 </div>
-</header>
-
-<section id="top">
-<div style="max-width: 1120px; margin: 0 auto; padding: 112px 32px 128px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 72px">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 28px; max-width: 860px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.24em; color: #7A5C2B">ליווי כלכלי ודיגיטלי לעסקים קטנים</p>
-<h1 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 400; font-size: clamp(40px, 5.4vw, 68px); line-height: 1.12; text-wrap: balance">אני לא שולח אותך לאנשים. אני בונה איתך את העסק.</h1>
-<p style="margin: 0; font-size: 19px; color: #4A544E; max-width: 30em">אתר, ניהול לקוחות, שיווק וכלכלה – במקום אחד, עם אדם אחד שמחזיק לך את המספרים כל חודש.</p>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 28px; padding-top: 8px">
-<a href="#contact" style="text-decoration: none; background: #1F3A2E; color: #FFFFFF; font-weight: 500; font-size: 16px; padding: 15px 30px; border-radius: 999px">לאבחון כלכלי</a>
-<a href="#packages" style="color: #1F3A2E; font-weight: 400; font-size: 16px">לחבילות</a>
-</div>
-</div>
-<img src="ido.jpg" alt="עידו כהן" style="display: block; width: 100%; max-width: 460px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 35%; border-radius: 4px">
+<div>
+<div class="sheet"><table>
+<caption>המספרה של אבי, חודש אחד</caption>
+<tbody>
+<tr><th scope="row">נכנסו החודש</th><td>40,000 ₪</td></tr>
+<tr class="out"><th scope="row">מע"מ</th><td dir="ltr">-6,100</td></tr>
+<tr class="out"><th scope="row">שכירות וארנונה</th><td dir="ltr">-6,500</td></tr>
+<tr class="out"><th scope="row">משכורת לעובד</th><td dir="ltr">-11,400</td></tr>
+<tr class="out"><th scope="row">חומרים, חשמל, סליקה</th><td dir="ltr">-3,100</td></tr>
+<tr class="out"><th scope="row">מס הכנסה וביטוח לאומי</th><td dir="ltr">-4,400</td></tr>
+<tr class="sum"><th scope="row">נשאר לאבי</th><td>8,500 ₪</td></tr>
+<tr class="sum"><th scope="row">לשעת עבודה</th><td>33 ₪</td></tr>
+</tbody></table></div>
+<p class="cap">עסק לדוגמה, 260 שעות עבודה בחודש. המספרים להמחשה.</p>
 </div>
 </section>
 
-<section id="services" style="border-top: 1px solid #DDD6C6">
-<div style="max-width: 1120px; margin: 0 auto; padding: 128px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 64px">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 14px; max-width: 34em">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.24em; color: #7A5C2B">המעטפת</p>
-<h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.2">ארבעה דברים שעובדים יחד</h2>
-<p style="margin: 0; font-size: 18px; color: #4A544E">האתר מביא פניות, ניהול הלקוחות לא נותן להן ליפול, השיווק מביא עוד, והמספרים אומרים מה באמת מרוויח.</p>
-</div>
-<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 48px">
+<section class="sec alt"><div class="w">
+<h2>מלא זה לא תמיד רווחי</h2>
+<div class="lead">
+<p>המספרה של אבי מלאה כל יום. נכנסו 40,000 ₪, ומבחוץ הכול נראה מצוין. אחרי כל התשלומים נשארו לו 8,500 ₪, שהם 33 ₪ לשעה.</p>
+<p>כשרואים את המספר הזה, אפשר להחליט מה לשנות: את המחירים, את ההוצאות או את השעות. הטבלה מראה לך אותו.</p>
+</div></div></section>
 
-<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; border-top: 1px solid #1F3A2E; padding-top: 20px">
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 15px; color: #7A5C2B">01</span>
-<h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 24px; line-height: 1.3">נוכחות דיגיטלית</h3>
-<p style="margin: 0; font-size: 16px; color: #4A544E">אתר שמציג את העסק נכון ומביא פניות.</p>
-</div>
-
-<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; border-top: 1px solid #1F3A2E; padding-top: 20px">
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 15px; color: #7A5C2B">02</span>
-<h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 24px; line-height: 1.3">ניהול לקוחות</h3>
-<p style="margin: 0; font-size: 16px; color: #4A544E">אף פנייה לא נופלת, וכל לקוח מקבל מענה בזמן.</p>
-</div>
-
-<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; border-top: 1px solid #1F3A2E; padding-top: 20px">
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 15px; color: #7A5C2B">03</span>
-<h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 24px; line-height: 1.3">שיווק</h3>
-<p style="margin: 0; font-size: 16px; color: #4A544E">שיווק קבוע ומדוד, שמביא לקוחות לאורך כל השנה.</p>
-</div>
-
-<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; border-top: 1px solid #1F3A2E; padding-top: 20px">
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 15px; color: #7A5C2B">04</span>
-<h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 24px; line-height: 1.3">ניהול כלכלי</h3>
-<p style="margin: 0; font-size: 16px; color: #4A544E">תמחור נכון, תזרים מסודר והפרדה בין העסק לבית.</p>
-</div>
-</div>
-</div>
-</section>
-
-<section id="packages" style="background: #EEE9DC">
-<div style="max-width: 1120px; margin: 0 auto; padding: 128px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 64px">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.24em; color: #7A5C2B">חבילות</p>
-<h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.2">ליווי חודשי, בהיקף שמתאים לעסק</h2>
-<p style="margin: 0; font-size: 17px; color: #4A544E">כל חבילה מותאמת לעסק. את ההיקף נגדיר יחד בשיחת ההיכרות.</p>
-</div>
-<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; align-items: stretch">
-
-<div style="background: transparent; border: 1px solid #C9C2AE; border-radius: 4px; padding: 40px 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 28px">יסוד</h3></div>
-<span aria-hidden="true" style="align-self: center; width: 40px; height: 1px; background: #C9C2AE"></span>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
-<li>ליווי כלכלי חודשי</li><li>תמונה ברורה של התזרים</li><li>תחזוקה שוטפת של התשתית</li>
-</ul>
-<a href="#contact" style="margin-top: auto; text-align: center; text-decoration: none; font-weight: 500; font-size: 15px; padding: 13px; border-radius: 999px; background: transparent; color: #1F3A2E; border: 1px solid #1F3A2E">לבחירת החבילה</a>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid #1F3A2E; border-radius: 4px; padding: 40px 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 28px">צמיחה</h3><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.12em; color: #1F3A2E">מומלצת</span></div>
-<span aria-hidden="true" style="align-self: center; width: 40px; height: 1px; background: #C9C2AE"></span>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
-<li>כל מה שביסוד</li><li>ליווי צמוד יותר</li><li>שיווק מנוהל</li><li>דוח ביצועים חודשי</li>
-</ul>
-<a href="#contact" style="margin-top: auto; text-align: center; text-decoration: none; font-weight: 500; font-size: 15px; padding: 13px; border-radius: 999px; background: #1F3A2E; color: #F7F1E8; border: 1px solid #1F3A2E">לבחירת החבילה</a>
-</div>
-
-<div style="background: transparent; border: 1px solid #C9C2AE; border-radius: 4px; padding: 40px 32px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 28px">שותף</h3></div>
-<span aria-hidden="true" style="align-self: center; width: 40px; height: 1px; background: #C9C2AE"></span>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
-<li>כל מה שבצמיחה</li><li>ליווי שבועי</li><li>ניתוח רווחיות מעמיק</li><li>תכנון כלכלי לעסק ולבית</li>
-</ul>
-<a href="#contact" style="margin-top: auto; text-align: center; text-decoration: none; font-weight: 500; font-size: 15px; padding: 13px; border-radius: 999px; background: transparent; color: #1F3A2E; border: 1px solid #1F3A2E">לבחירת החבילה</a>
-</div>
-</div>
-</div>
-</section>
-
-<section id="process">
-<div style="max-width: 1120px; margin: 0 auto; padding: 128px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 64px">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.24em; color: #7A5C2B">איך מתחילים</p>
-<h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.2">חמישה צעדים, מהשיחה הראשונה ועד דוח חודשי</h2>
-</div>
-<div style="width: 100%; box-sizing: border-box; background: #FFFFFF; border: 1px solid #DDD6C6; border-radius: 4px; padding: 56px 24px">
-<ol style="position: relative; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); row-gap: 40px">
-<span class="steps-line" aria-hidden="true" style="position: absolute; top: 32px; left: 10%; right: 10%; height: 1px; background: #C9C2AE"></span>
-
-<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 20px">
-<span style="width: 64px; height: 64px; box-sizing: border-box; border-radius: 50%; border: 1px solid #1F3A2E; background: #1F3A2E; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 24px">1</span>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding-inline: 12px">
-<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; color: #7A5C2B">יום 1</span>
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 22px; font-weight: 500; line-height: 1.3">שיחת היכרות</span>
-<span style="font-size: 15px; color: #4A544E; max-width: 16em">30 דקות, בלי עלות.</span>
-</div>
-</li>
-
-<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 20px">
-<span style="width: 64px; height: 64px; box-sizing: border-box; border-radius: 50%; border: 1px solid #1F3A2E; background: #FFFFFF; color: #1F3A2E; display: flex; align-items: center; justify-content: center; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 24px">2</span>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding-inline: 12px">
-<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; color: #7A5C2B">שבוע 1</span>
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 22px; font-weight: 500; line-height: 1.3">אבחון כלכלי</span>
-<span style="font-size: 15px; color: #4A544E; max-width: 16em">מפת כסף, רווח אמיתי ו-3 צעדים ראשונים.</span>
-</div>
-</li>
-
-<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 20px">
-<span style="width: 64px; height: 64px; box-sizing: border-box; border-radius: 50%; border: 1px solid #1F3A2E; background: #FFFFFF; color: #1F3A2E; display: flex; align-items: center; justify-content: center; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 24px">3</span>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding-inline: 12px">
-<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; color: #7A5C2B">שבוע 2</span>
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 22px; font-weight: 500; line-height: 1.3">הצעה</span>
-<span style="font-size: 15px; color: #4A544E; max-width: 16em">חבילה מומלצת והיקף כתוב.</span>
-</div>
-</li>
-
-<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 20px">
-<span style="width: 64px; height: 64px; box-sizing: border-box; border-radius: 50%; border: 1px solid #1F3A2E; background: #FFFFFF; color: #1F3A2E; display: flex; align-items: center; justify-content: center; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 24px">4</span>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding-inline: 12px">
-<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; color: #7A5C2B">שבועות 2–5</span>
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 22px; font-weight: 500; line-height: 1.3">הקמה</span>
-<span style="font-size: 15px; color: #4A544E; max-width: 16em">בונים יחד את התשתית של העסק.</span>
-</div>
-</li>
-
-<li style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 20px">
-<span style="width: 64px; height: 64px; box-sizing: border-box; border-radius: 50%; border: 1px solid #1F3A2E; background: #FFFFFF; color: #1F3A2E; display: flex; align-items: center; justify-content: center; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 24px">5</span>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding-inline: 12px">
-<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; color: #7A5C2B">מהשבוע ה-6</span>
-<span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 22px; font-weight: 500; line-height: 1.3">ליווי חודשי</span>
-<span style="font-size: 15px; color: #4A544E; max-width: 16em">פגישות קבועות ודוח של עמוד אחד.</span>
-</div>
-</li>
+<section class="sec"><div class="w">
+<h2>איך משתמשים בטבלה</h2>
+<ol class="rows">
+<li><h3>ממלאים</h3><p>כמה נכנס וכמה יצא בחודש אחד, רק בתאים הצהובים. השאר מתחשב לבד.</p></li>
+<li><h3>רואים</h3><p>כמה נשאר בסוף החודש, כמה יצא לשעת עבודה, ומה היה החודש החזק והחלש.</p></li>
+<li><h3>מחליטים</h3><p>כשהמספרים ברורים, קל יותר לדעת מה לשנות.</p></li>
 </ol>
-</div>
-</div>
-</section>
+<a class="btn go" href="#contact" data-open>לקבלת הטבלה לחצו כאן</a>
+</div></section>
 
-<section id="contact" style="background: #1F3A2E; color: #F7F1E8">
-<div style="max-width: 1120px; margin: 0 auto; padding: 128px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 56px">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 18px; max-width: 720px">
-<h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.2">שיחת היכרות של 30 דקות, בלי עלות</h2>
-<p style="margin: 0; font-size: 18px; color: #E4DFD0">נבין איפה העסק עומד ומה הצעד הראשון. אם מתאים, נקבע אבחון.</p>
-</div>
-<form id="lead-form" style="width: 100%; max-width: 520px; display: flex; flex-direction: column; gap: 20px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #E4DFD0">שם (חובה)<input name="name" type="text" required autocomplete="name" style="padding: 12px 0; border: 0; border-bottom: 1px solid #6F8577; background: transparent; color: #F7F1E8; text-align: center"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #E4DFD0">טלפון (חובה)<input name="phone" type="tel" required autocomplete="tel" style="padding: 12px 0; border: 0; border-bottom: 1px solid #6F8577; background: transparent; color: #F7F1E8; text-align: center"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #E4DFD0">ספר לי על העסק במשפט<textarea name="about" rows="2" style="padding: 12px 0; border: 0; border-bottom: 1px solid #6F8577; background: transparent; color: #F7F1E8; resize: vertical; text-align: center"></textarea></label>
-<label style="display: flex; align-items: flex-start; justify-content: center; gap: 10px; font-size: 14px; color: #E4DFD0; line-height: 1.6; text-align: right"><input type="checkbox" name="consent" value="כן" required style="margin-top: 5px; width: 18px; height: 18px; flex: none; accent-color: #C9A45C"><span>אני מאשר/ת שעידו כהן ייצור איתי קשר לגבי הפנייה, בהתאם ל<a href="privacy.html" style="color: #E4DFD0">מדיניות הפרטיות</a>.</span></label>
-<input type="hidden" name="source" value="אתר">
-<button type="submit" style="align-self: center; border: 0; background: #F7F1E8; color: #1F3A2E; font: inherit; font-weight: 500; font-size: 16px; padding: 15px 32px; border-radius: 999px; cursor: pointer; margin-top: 8px">שלחו לי פרטים</button>
+<section class="sec alt"><div class="w">
+<h2>שאלות קצרות</h2>
+<details><summary>זה באמת בחינם?</summary><p>כן. הטבלה שלך, גם אם לא נעבוד יחד.</p></details>
+<details><summary>מי רואה את המספרים שלי?</summary><p>רק מי שיקבל ממך את הקובץ. הוא נשמר אצלך, והמספרים שממלאים בו לא מגיעים אליי.</p></details>
+<details><summary>למה צריך טלפון?</summary><p>כדי שאוכל לחזור אליך ולשאול אם הטבלה עזרה.</p></details>
+<details><summary>באיזו תוכנה פותחים אותה?</summary><p>באקסל או ב-Google Sheets. הכי נוח למלא במחשב.</p></details>
+</div></section>
+
+<section id="contact">
+<div class="box">
+<div id="ask">
+<h2 id="ask-title" tabindex="-1">לקבלת הטבלה</h2>
+<p>משאירים שם וטלפון, ומיד אחר כך אפשר להוריד.</p>
+<form id="lead-form" novalidate>
+<div class="f"><label for="name">שם</label><input id="name" name="name" type="text" required autocomplete="name" aria-describedby="name-err"><span class="err" id="name-err" hidden>צריך למלא שם.</span></div>
+<div class="f"><label for="phone">טלפון</label><input id="phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" aria-describedby="phone-err"><span class="err" id="phone-err" hidden>צריך מספר טלפון מלא, למשל 050-1234567.</span></div>
+<div><label class="ok"><input id="consent" type="checkbox" name="consent" value="כן" required aria-describedby="consent-err"><span>אני מאשר/ת שעידו כהן ייצור איתי קשר לגבי הפנייה, בהתאם ל<a href="privacy.html" target="_blank" rel="noopener">מדיניות הפרטיות</a>.</span></label><span class="err" id="consent-err" hidden>צריך לסמן את האישור כדי להמשיך.</span></div>
+<input type="hidden" name="source" value="דף נחיתה – טבלה">
+<button class="btn" type="submit">שליחה והורדת הטבלה</button>
+<p class="err" id="send-err" role="alert" hidden>השליחה לא הצליחה. כדאי לבדוק את החיבור לאינטרנט וללחוץ שוב.</p>
 </form>
-<p id="lead-thanks" role="status" hidden style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 26px">תודה! אחזור אליך תוך יום עסקים.</p>
 </div>
-<div style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; border-top: 1px solid #35503F; text-align: center; font-size: 13px; color: #C9C2AE">© עידו כהן · כלכלן פרטי לעסק · אין באמור ייעוץ השקעות או ייעוץ מס<br><a href="privacy.html" style="color: #C9C2AE">מדיניות פרטיות</a> · <a href="terms.html" style="color: #C9C2AE">תנאי שימוש</a> · <a href="accessibility.html" style="color: #C9C2AE">הצהרת נגישות</a></div>
+<div id="lead-thanks" class="done" hidden>
+<h2 id="done-title" tabindex="-1">תודה! הטבלה שלך מוכנה.</h2>
+<a id="dl" class="btn" href="free-table.xlsx" download="כמה כסף נשאר לעסק.xlsx">להורדת הטבלה</a>
+<p class="hint">נכנסת מהטלפון? הכי נוח למלא במחשב. <a href="https://wa.me/?text=%D7%94%D7%98%D7%91%D7%9C%D7%94%20%D7%9C%D7%A2%D7%A1%D7%A7%3A%20https%3A%2F%2Fidocohen.site%2Ffree-table.xlsx" target="_blank" rel="noopener">אפשר לשלוח לעצמך את הקישור בוואטסאפ</a> ולפתוח אותו שם.</p>
+</div>
+</div>
+<footer>© עידו כהן · כלכלן פרטי לעסק · אין באמור ייעוץ השקעות או ייעוץ מס<br><a href="services.html">השירותים שלי</a> · <a href="privacy.html">מדיניות פרטיות</a> · <a href="terms.html">תנאי שימוש</a> · <a href="accessibility.html">הצהרת נגישות</a></footer>
 </section>
-
-</div>
+</main>
 <script>
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzJ85zPOyL_mIRW9_cWczL0MMCf_gDiu14_1hlUksZR5CdF1rSlOGTzXDKMFeCdXPYM/exec';
-const form = document.getElementById('lead-form');
+const $ = (id) => document.getElementById(id);
+const form = $('lead-form'), btn = form.querySelector('button'), label = btn.textContent;
+const computer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+// הכפתורים בדף גוללים לטופס; במחשב הסמן כבר מחכה בשדה השם
+document.querySelectorAll('[data-open]').forEach((a) => a.addEventListener('click', () => {
+  if (computer && !form.closest('[hidden]')) $('name').focus({ preventScroll: true });
+}));
+
+const valid = {
+  name: () => $('name').value.trim().length > 1,
+  phone: () => /^(0\d{8,9}|972\d{8,9})$/.test($('phone').value.replace(/\D/g, '')),
+  consent: () => $('consent').checked,
+};
+const check = (id) => {
+  const ok = valid[id]();
+  $(id + '-err').hidden = ok;
+  $(id).setAttribute('aria-invalid', String(!ok));
+  return ok;
+};
+Object.keys(valid).forEach((id) => $(id).addEventListener('input', () => { if (!$(id + '-err').hidden) check(id); }));
+
 form.addEventListener('submit', async (ev) => {
   ev.preventDefault();
-  const btn = form.querySelector('button');
+  const bad = Object.keys(valid).filter((id) => !check(id));
+  if (bad.length) { $(bad[0]).focus(); return; }
+  $('send-err').hidden = true;
   btn.disabled = true; btn.textContent = 'שולח...';
   try {
     await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(form)) });
-    form.hidden = true;
-    document.getElementById('lead-thanks').hidden = false;
   } catch (e) {
-    btn.disabled = false; btn.textContent = 'שלחו לי פרטים';
-    alert('משהו השתבש בשליחה. נסו שוב בעוד רגע.');
+    btn.disabled = false; btn.textContent = label;
+    $('send-err').hidden = false;
+    return;
   }
+  $('ask').hidden = true;
+  $('lead-thanks').hidden = false;
+  $('done-title').focus({ preventScroll: true });
+  $('contact').scrollIntoView();
+  if (computer) $('dl').click(); // במחשב ההורדה מתחילה לבד
 });
 </script>
 <script src="a11y.js"></script>
